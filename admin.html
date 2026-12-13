@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Data Hunt · Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="assets/rise-logo.png" alt="RISE">
+    <h1>Data Hunt · Admin</h1>
+  </header>
+  <main class="wide">
+    <section class="card">
+      <h2>1. Site &amp; files</h2>
+      <label for="baseUrl">Site base URL <span class="hint">e.g. https://you.github.io/data-hunt/ (clue QR codes point here)</span></label>
+      <div class="row">
+        <input type="url" id="baseUrl" placeholder="https://you.github.io/data-hunt/">
+        <button class="btn small" id="saveBase" type="button">Save URL</button>
+      </div>
+      <h3>Public file (goes in the repo)</h3>
+      <div class="row">
+        <button class="btn small ghost" id="loadSite" type="button">Load puzzles.json from this site</button>
+        <label class="btn small ghost" style="margin:0">Open puzzles.json<input type="file" id="loadFile" accept=".json,application/json" hidden></label>
+        <button class="btn small" id="export" type="button">Export puzzles.json</button>
+      </div>
+      <h3>Private backup (answers, links, phone; never commit it)</h3>
+      <p class="hint">Keep it in the <code>private/</code> folder, which is excluded from git. You need it to edit final-task rounds later.</p>
+      <div class="row">
+        <button class="btn small ghost" id="exportPrivate" type="button">Export private backup</button>
+        <label class="btn small ghost" style="margin:0">Open private backup<input type="file" id="loadPrivate" accept=".json,application/json" hidden></label>
+      </div>
+      <div id="fileMsg" class="hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2 id="formTitle">2. Add a clue</h2>
+      <form id="form" autocomplete="off">
+        <label for="type">Type</label>
+        <select id="type">
+          <option value="puzzle">Puzzle clue (games → WhatsApp group)</option>
+          <option value="trivia">Final task (trivia rounds → contact number)</option>
+        </select>
+
+        <label for="title">Title <span class="hint">shown to players and printed under the QR</span></label>
+        <input type="text" id="title" required>
+
+        <div class="for-puzzle">
+          <label for="link">WhatsApp group invite link <span class="hint" id="linkHint"></span></label>
+          <input type="url" id="link" placeholder="https://chat.whatsapp.com/...">
+
+          <h3>Puzzle pool</h3>
+          <p class="hint">Each phone gets one puzzle from this pool at random and keeps it. Use <b>Try</b> to play it yourself.</p>
+          <div id="pool"></div>
+          <div class="row">
+            <select id="newGame" style="width:auto"></select>
+            <select id="newDiff" style="width:auto">
+              <option value="easy" selected>Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+            <button class="btn small" type="button" id="addGame">+ Add puzzle</button>
+            <button class="btn small ghost" type="button" id="addAll">+ One of each game</button>
+          </div>
+        </div>
+
+        <div class="for-trivia">
+          <label for="text">Intro text <span class="hint">optional, shown before round 1</span></label>
+          <textarea id="text" style="min-height:3rem;font-family:inherit"></textarea>
+          <h3>Rounds</h3>
+          <p class="hint" id="roundsHint"></p>
+          <div id="rounds"></div>
+          <button class="btn small ghost" type="button" id="addRound">+ Add round</button>
+          <label for="phone">Contact phone number <span class="hint" id="phoneHint">with country code, e.g. +91 98765 43210</span></label>
+          <input type="tel" id="phone">
+        </div>
+
+        <div id="formMsg" class="hidden"></div>
+        <button class="btn green" type="submit" id="saveBtn">Save clue</button>
+        <button class="btn ghost hidden" type="button" id="cancel">Cancel edit</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="row" style="justify-content:space-between">
+        <h2 style="margin:0">3. Clues (<span id="count">0</span>)</h2>
+        <button class="btn small" type="button" id="downloadAll">Download all PNGs</button>
+      </div>
+      <p class="hint">Clue QR codes contain only the id, so you can change a clue after printing.</p>
+      <div class="grid-list" id="list"></div>
+    </section>
+  </main>
+
+  <dialog id="tryDialog">
+    <div class="row" style="justify-content:space-between">
+      <strong id="tryTitle"></strong>
+      <button class="btn small ghost" type="button" id="tryClose">Close</button>
+    </div>
+    <p class="how" id="tryHow"></p>
+    <div id="tryBoard"></div>
+    <div class="status" id="tryStatus"></div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"
+          integrity="sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k"
+          crossorigin="anonymous"></script>
+  <script src="common.js"></script>
+  <script src="games/floodlights.js"></script>
+  <script src="games/memory.js"></script>
+  <script src="games/clearpath.js"></script>
+  <script src="games/passball.js"></script>
+  <script src="games/mow.js"></script>
+  <script src="games/wetpitch.js"></script>
+  <script src="rounds.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

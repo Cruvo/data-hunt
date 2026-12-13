@@ -1,0 +1,589 @@
+{
+  "version": 2,
+  "baseUrl": "",
+  "entries": [
+    {
+      "id": "hrt8j3ztvj",
+      "type": "puzzle",
+      "title": "Clue 1",
+      "variants": [
+        {
+          "vid": "cp2pyr",
+          "game": "floodlights",
+          "diff": "easy",
+          "level": {
+            "size": 4,
+            "lights": "1110111000010001"
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "iIfrKTRNwFwq0Jlx9x5vGg==",
+            "iv": "KTUeTURHrIKxVH2g",
+            "data": "5Lr1nvFtLMW5aDdriNttSu0zr403BYVIFbzCRORLiOKdzG8og00Do2LZDiCtx7dljsOv2j7F57fvEn5Vj7ILdAAcR/Arnn/NIdho"
+          }
+        },
+        {
+          "vid": "95gwmv",
+          "game": "memory",
+          "diff": "easy",
+          "level": {
+            "rounds": 5,
+            "seq": [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "bwbBHkJ7axkiPtc/Lrlc+w==",
+            "iv": "ZeZAb1k0j27gd1Bg",
+            "data": "wyEGFafsX+uvMvi826wN7pEf9P7F3yAithZ3jYdQFdkNDYhEkC/C7nhCQ65KkvCwApQevBRJWh9aS0dtgEr3BKucA7aEU92VEDOG"
+          }
+        },
+        {
+          "vid": "m7awr8",
+          "game": "clearpath",
+          "diff": "easy",
+          "level": {
+            "blocks": [
+              [
+                2,
+                0,
+                2,
+                1
+              ],
+              [
+                3,
+                0,
+                3,
+                1
+              ],
+              [
+                2,
+                5,
+                3,
+                0
+              ],
+              [
+                4,
+                1,
+                3,
+                1
+              ],
+              [
+                0,
+                3,
+                3,
+                1
+              ],
+              [
+                3,
+                4,
+                2,
+                0
+              ],
+              [
+                2,
+                3,
+                2,
+                0
+              ]
+            ],
+            "moves": 4
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "96Y6C7XWPSKhxVH1h+7u8A==",
+            "iv": "R7J7TA/mRaz7FUEl",
+            "data": "09EeJV8pqPaf2YjWQwLCyr/ozAVgcWFP9rApDC/2Q7f4PDAztJNtisBNlAomEMMLamlDl5vmYs0qntxRZEYPcWlH92CoiJyNDBCF"
+          }
+        },
+        {
+          "vid": "ahqucb",
+          "game": "passball",
+          "diff": "easy",
+          "level": {
+            "w": 4,
+            "rows": 4,
+            "inRow": 2,
+            "outRow": 0,
+            "types": "IIILLLILILILLIII",
+            "rots": "1332320000101033"
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "T/8eYh5z4upbrPWunOALqQ==",
+            "iv": "cqNDEkhYXw5Zu4Rr",
+            "data": "CqqJkQjWDkwMLYZC9WMHAph0sSvDhtBWP3ZQmnc2B8i28Q0wD7M0Hnl6WhJks0NeN3jkZBlKwpCHjA88qXz03NhmNP03C0uDhY/R"
+          }
+        },
+        {
+          "vid": "f9zbnx",
+          "game": "mow",
+          "diff": "easy",
+          "level": {
+            "w": 5,
+            "rows": 5,
+            "start": 11,
+            "cones": "1100011000000010000000000"
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "GkFSCyShpPoat36ACFSuRg==",
+            "iv": "gI8PydlfNPhaQlqi",
+            "data": "VJ/DJmjnL9dcbZmjql8FpDMOVAqATvUZxfGwEw5CwV43Ntf6LPGx4xGVdfy51OIwTMwXVNic6bTdpq927uoYBB0395NhU86XAGQa"
+          }
+        },
+        {
+          "vid": "ir8i75",
+          "game": "wetpitch",
+          "diff": "easy",
+          "level": {
+            "size": 6,
+            "ball": 20,
+            "goal": 7,
+            "walls": "000000100110001000000100000000000000",
+            "moves": 4,
+            "limit": 7
+          },
+          "lock": {
+            "iter": 250000,
+            "salt": "D9JudueZlHR+FC2NLx1PxA==",
+            "iv": "pC007wPQkEL6vE4y",
+            "data": "qZ/jkqctLveuqr4FHjDxXbKNLTr7R5YiuGnmhp5joybo6MLONCpzkeeO/GPtGLVnLuPBd9RXztkEzJ6nW7cYtb4TxepuYwEwL5vE"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kx3t79ybq3",
+      "type": "trivia",
+      "title": "Final task",
+      "text": "Four quick rounds, one question each. Tap an answer in every round, then submit. You can try as many times as you need.",
+      "rounds": [
+        {
+          "title": "Multiple choice",
+          "questions": [
+            {
+              "q": "Who has scored the most goals in Premier League history?",
+              "options": [
+                "Wayne Rooney",
+                "Harry Kane",
+                "Alan Shearer",
+                "Gareth Barry"
+              ]
+            },
+            {
+              "q": "A player throws the ball from a throw-in straight into the other team's goal, without anyone touching it. What happens?",
+              "options": [
+                "Goal",
+                "Corner",
+                "Re-throw",
+                "Goal kick"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "True or false",
+          "questions": [
+            {
+              "q": "True or false: Lamine Yamal is the youngest player ever to score in the Champions League.",
+              "options": [
+                "True",
+                "False"
+              ]
+            },
+            {
+              "q": "True or false: Cristiano Ronaldo has won the second most trophies of any footballer in history.",
+              "options": [
+                "True",
+                "False"
+              ]
+            },
+            {
+              "q": "True or false: Lionel Messi has won the European Golden Shoe (top scorer in Europe's leagues) more times than anyone else.",
+              "options": [
+                "True",
+                "False"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Higher or lower",
+          "questions": [
+            {
+              "q": "Which club has won MORE Champions League titles?",
+              "options": [
+                "AC Milan",
+                "Real Madrid"
+              ]
+            },
+            {
+              "q": "Which club has LOST more Champions League matches?",
+              "options": [
+                "Real Madrid",
+                "Barcelona"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Who am I?",
+          "questions": [
+            {
+              "q": "Who am I?",
+              "options": [
+                "Lionel Messi",
+                "Cristiano Ronaldo",
+                "Neymar",
+                "Lamine Yamal"
+              ],
+              "clues": [
+                "I am from Argentina and I wear the number 10.",
+                "I was captain when Argentina won the 2022 World Cup.",
+                "I played for Barcelona for most of my career."
+              ]
+            },
+            {
+              "q": "Who am I?",
+              "options": [
+                "Lionel Messi",
+                "Cristiano Ronaldo",
+                "Neymar",
+                "Lamine Yamal"
+              ],
+              "clues": [
+                "I am from Portugal.",
+                "My nickname is CR7.",
+                "I shout \"Siuuu!\" when I celebrate a goal."
+              ]
+            },
+            {
+              "q": "Who am I?",
+              "options": [
+                "Lionel Messi",
+                "Cristiano Ronaldo",
+                "Neymar",
+                "Lamine Yamal"
+              ],
+              "clues": [
+                "I am from Brazil.",
+                "I have played for Santos, Barcelona and PSG.",
+                "I have scored more goals for Brazil's men's team than anyone else."
+              ]
+            },
+            {
+              "q": "Who am I?",
+              "options": [
+                "Lionel Messi",
+                "Cristiano Ronaldo",
+                "Neymar",
+                "Lamine Yamal"
+              ],
+              "clues": [
+                "I am a teenager from Spain.",
+                "I play for Barcelona.",
+                "I won Euro 2024 with Spain when I was just 17."
+              ]
+            }
+          ]
+        }
+      ],
+      "locks": [
+        {
+          "iter": 250000,
+          "salt": "g1vp2zYUlqCLUoAZ+/PeIg==",
+          "iv": "jniesxuYyNjCuGBy",
+          "data": "ixDTdjdabLfGCTYcJ5QN9QWbERd3HrAX4UTVRnNOOqtiuNMjodF2XgPUfw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "7Ndm7cL7On1I+n+Il/854Q==",
+          "iv": "cUQh59Z0kAxDioPG",
+          "data": "ZJD8mZ7DxfM8NSBjtdA8b9cxcCVLy6H4F5ekqJOsHWUg0HhL6vc/alqo8A=="
+        },
+        {
+          "iter": 250000,
+          "salt": "kJDuu3VMHKGWC6Zm0AALaw==",
+          "iv": "eyUayyBPzSgt39cP",
+          "data": "K5IBRg9FPeKIzNmGydvRFXv/wanSnpE5OpVOdCso2u8UUuN+RtqCiQz12g=="
+        },
+        {
+          "iter": 250000,
+          "salt": "L0u3RAhC23OTJ6+gjUNp+Q==",
+          "iv": "8VJtXIPX+QT8Emea",
+          "data": "oAS5OgLF9L9GVj2gi8lhS5prJU7HL/lghyou8qqeXo+/rELGbZtPToiZTg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "hX4w0wRBQTSGyDvkemc74A==",
+          "iv": "skofaxIX7HCUwR3p",
+          "data": "2TsnRI6ZLy+/wcrK3M7i2wvU6HolAy+8QcTo+Sxy4yqL7cp+/j0kSy+/+g=="
+        },
+        {
+          "iter": 250000,
+          "salt": "t/f5sS1ycIYcKULKouBaXQ==",
+          "iv": "bO1lgugSRFAwn0Ix",
+          "data": "XCHVzpRcZxRtBdnfYDVs4IzLSBrFhdT6OLc/XevEwpWl4wdp2tzBQtCO1Q=="
+        },
+        {
+          "iter": 250000,
+          "salt": "9SqFysLaOeMmHqFhImt9eQ==",
+          "iv": "ppmGxKyfHxKcGIiK",
+          "data": "kDG1Zwgoe2uauC5sBVYlnC4BKAfvK3vROPl1BJ+xw1lfOiVFi75s++QyjQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "PC6XWRWW7Cbj12jDVYpu0g==",
+          "iv": "nTJPstJp2DNAQRl7",
+          "data": "Yfm8VmRarp3WgiXz805dIIbob81wvM/sqsBB967HbKieO0hLigRtkN76IQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "HY3jfJ1KpXW/uySjTxGdGA==",
+          "iv": "pDssE5pvr7pyb/8n",
+          "data": "ZSDtsL4kzkKIR4neX7QqA4+CELYQusl99lL+sWhID1K3e4T2UoXdm377NA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "HjusVZZRs2Ylj32d6v14ng==",
+          "iv": "bgvpsFOaP5HsGzXf",
+          "data": "0I9gG4IxYiARvzYdshGvtc4CnwBWXhpWrq9IkCFsLv+esX5CeCwc4FW8Iw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "QUf9ZxmwUmZZYJNFwy7orQ==",
+          "iv": "FFGoTagd5m30yL6i",
+          "data": "3IhI02YShj2VZ48Fd9pc41iFaF/KZa0vSI2WjEjYAHNZRaAo4If2matNtA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "oOXu5OZblj/7MpVAlarmlw==",
+          "iv": "zbKwpi5rpqEupU62",
+          "data": "ZwgcFyJmV2xkf4mgdSK6Zkl1Zw3V7y8FmDL+9/iVxybK6Z1DRSYuWt/mcw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "1GhisIdBxLm79i1DbPCHVQ==",
+          "iv": "wXbEly7xZwoOzut4",
+          "data": "2X5N9ytUPx0QoupYgRxtekKK7VzkZ5B9Ea4/iSjbNaBihKTWdFEATizL5A=="
+        },
+        {
+          "iter": 250000,
+          "salt": "0U3a93W1d7iXzlbdnyGzGQ==",
+          "iv": "4yHagLlzD4Sm00h5",
+          "data": "X6vrRxPRP9pMfimR3rgKLz1dPRDwhl9H0pnusH5SuLllWPMsdVHM8M1SGA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "SsCWw9mRiKnYqoduJWTCkA==",
+          "iv": "xJRExIOLYGg5339W",
+          "data": "Awd258d+UAzCdEkkhIdmXf4Y6jOh/JutuBwNYfmEt3TuQpQcD1BcbiGgTg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "47btBgbsXNHEslX7CTOP7g==",
+          "iv": "EjhzRjEoapu/9blI",
+          "data": "rXzD+nIESaQWffj+JSj8GgDGBhgCvZZFJhsTtMDcSYUNQI9Yi0GS5JdwKw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "oRyU/vVHCTyEI7zviCFAOA==",
+          "iv": "GhkMpo1AUlgBo7j2",
+          "data": "dno1bNvMloJ/iHr/5q/2kInyn0SKAvcBxCa8RLUoSraE+5+xMnizWzM2SA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "OY+NlBzH2+ODxqQTvwKXWw==",
+          "iv": "CRJkc23FPDZiHJSP",
+          "data": "wUUDAxFjO03yIKPiZisyUNk+2Ucv4TlESS3tAXHfyKw+3IxUR9/DHvAwSg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "a6CSjbjNxbMn25ApiNOckA==",
+          "iv": "PpSBpIenm5uAnwmJ",
+          "data": "WGJZN3ty9rfcbYghhdClgsj0oYHmU7aEiQqZPy0aIrIgcq7Xokgf2p1aDQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "5v7Z/CQkqUq9g/UzyllZCw==",
+          "iv": "Thlm0ilBJWw4c17A",
+          "data": "bvqHsxAUQ3LTehmzSNVGrZOjwyloCLTHdfviMPG6qcnA4jSNgBhXx4L2hg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "9ZUBkskCGBbCZNo//gz9Kg==",
+          "iv": "hbLqhgvAGNn7mmns",
+          "data": "Jj/W7dQWDipXdcSctJ/ZnMbBP1+VnGQlecqTv9hPaWLqPi1AtT1KU5U+SQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "xaUhAF8LHkJ+ZTKhCAqFDA==",
+          "iv": "Jj3jTa0xQN/g+q+L",
+          "data": "AISSlcpn69SxT4IYuDxat1bXC8kpr72YK/IyIA2PRWvgsqIklZ666XwC2g=="
+        },
+        {
+          "iter": 250000,
+          "salt": "eeioIeHl7A/bgF+JbuP4DQ==",
+          "iv": "DJz3SVuTDEnwYuV3",
+          "data": "8lP8IH3ttZG2btThAMbuWviAzjX/Ctu0XEqHbj0N7kUvEwAKRlEMANU1JQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "bxRFuAw/r/u0ko6V6hJXjA==",
+          "iv": "vwxfyRnREdSfXOGj",
+          "data": "9LirlQ/iBiPdHf66siKjk5sNwGA6XuRW2DxwLTD4qMjRP1eHpeXpv7xRLA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "0uMzUWs0c9V5MSyq0SUcvw==",
+          "iv": "vh+bWJ3JjjCo5JP2",
+          "data": "RzcMPXllQBdI15quizWipD6uWmyyw6F6C6HHxOmRCksnkRil8AHGQHNs5g=="
+        },
+        {
+          "iter": 250000,
+          "salt": "DAyc/5gr5lvKRQrufWZzyg==",
+          "iv": "35xL2j4MEbDb6Tu8",
+          "data": "Rv+3Mo5uWXk3V0khbku1QzIvGqpZ8Fx1MaGqw7MCVpMtF+feXbN0D7hnyw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "srrhZNrRN1gyiqUnkYuWYA==",
+          "iv": "aiVJOKACT8KB5t33",
+          "data": "bqFwuaCkdBj/4Pld5u0YvlrAdmJGULUjaeK4PV/RNJtIvcJltE3owCnArA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "dRgqOueFM+ilkUz2Zr7xbQ==",
+          "iv": "WQoZ2GE6GTvQijOR",
+          "data": "9gKnhO2hN3DW6Qu2y/cJVVUXNevGrFEfh59WzKPzAcZ+AhtdO+Jr08mkmQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "bO8FgIx7Fp7yib+KxsjTKA==",
+          "iv": "B8B4KeaVEr1QxtdA",
+          "data": "x/cGLLCPp7k7LXigfRZepRzYlnYPGi4icatODYCTYqMoAy4aNhUkCP3Lqw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "npkDLfcKXbR64uORNMB8xg==",
+          "iv": "QSus2Bi8Tt6RGElx",
+          "data": "VOPLlM9C4KmRDujfOGVH18a0ffxqcTi+lJwuhCD+uuEc8QPAtJeM5yIpPg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "aMVmi/QJVGP3pGO4kj+W/g==",
+          "iv": "qpNDE0+7yFoBSlMk",
+          "data": "lLBG4X8jNuYBHWd7zjv5jSWTLcsAiQY2kOG+jTtYE/+m5RL+xrf3EqWKIg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "/ELCZqIQ2mL68XbT8cFjbQ==",
+          "iv": "YnkWZ1PStpSk+5bO",
+          "data": "cXHngB2k1Lia/VWDCOwgxZUD4aItkMQGaR3E5DMkEIT+vpGufUkvMFJkOQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "rZ0q9HRbfHpRc5bXuZkxeQ==",
+          "iv": "Lo+aqKfKE4rQqZGM",
+          "data": "Ee6mcs6shEPM8X8Pnl2p218uHD3U3afMMsUo6kXiD1VMr3RzjdIVkOKmag=="
+        },
+        {
+          "iter": 250000,
+          "salt": "/N4CaCPIQCX4jLP5GASiFA==",
+          "iv": "oWgn5MZwBA2KVg55",
+          "data": "+u/CZXg9TvFtd+7/VVh2neg8uCfhRHJNxJgywUua7pbedT2kALtdsAa9BQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "NzxrQMDRSJdvTuc8/mQayw==",
+          "iv": "PhlGNg5lFgdnVkt5",
+          "data": "USLV1DH+am0qrxdRMviPtpqE2+bgc1MowCk3PCr1TrfinUiX/GAY1Icnsw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "M7FKNCAumEn6xg7ni20ObQ==",
+          "iv": "z9zN+PqSeOCWoPvM",
+          "data": "6Arh9HwMXgwUxFXf8Xf+wxvo9nMFnNjxX04BdzkClIhI9z/jaJYDTn7IBw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "e1eFIiJis6M8vzx9HoIoUQ==",
+          "iv": "PpNH56seduvB3Ky/",
+          "data": "09mwujH/dW6tPSF4I+12r1Of8dCQ49tX65WYm9DgbReACSBNrV1fQrWsUw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "MMJRe9Pm3GwP0pB+zeSVLQ==",
+          "iv": "bslQZLjsgzIG7Mte",
+          "data": "ORPKTbHsk2gdcnsDOFJ299xM+G3vSzrH50eIKGWxojHZDC5zqoc/2hxaIg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "QWJNRCjnRMFMXNdGdAWgyA==",
+          "iv": "ot2IRigjXdDFKXuc",
+          "data": "bOv782E4RhGUuPY37s5LEvzIhS71bzNc/dCLtVklze2pEfBvJKgfqCZ3Mg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "S3cHXPhGLpARowZnh0UDzQ==",
+          "iv": "DAtkuZqFRPTx22TG",
+          "data": "qZvoiUSws6Fc7LhhBK+g4pZDaNRkaSuGM0di3qZW6TS2JqQTkP1YMzqSeg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "IpzC1QkstFOkvVHdIChLkg==",
+          "iv": "bre4pigqQ54aucPD",
+          "data": "1zTAG4kuFUX7sIIJeb+YTSC9ARNR9XrZilZvuvaqZmxqnhctWO9FD1bjQg=="
+        },
+        {
+          "iter": 250000,
+          "salt": "qivq9xj7UkySGjnSa6oRmg==",
+          "iv": "QlO5T0omIutXRPUd",
+          "data": "qW/vgPgov9Hgr6z9CxfNeHzLoWfTwV2Io8JqnJQ108iAjz2fbOZxJqOyHQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "Rqd6DvmD1YddrypbNvrzTw==",
+          "iv": "/bgLfN9TNf4nQ+2N",
+          "data": "BzREE0NtkyW11FAKdjEHZpvh9XsM84QK43tZLX8jr6TuW59U6EbgEdQoaA=="
+        },
+        {
+          "iter": 250000,
+          "salt": "VIbFAVe6/3BZ/2WLynPsyg==",
+          "iv": "yJhaZwfzcms17d7E",
+          "data": "0fjlZ6hdVDegkVPCP0ZgZ74J9szYjntud5KqP+SAkOrAuziRYxoyipoTCw=="
+        },
+        {
+          "iter": 250000,
+          "salt": "v5hDpYq3MCY9LEummmF/Sw==",
+          "iv": "9it+UJrJKu1xSsry",
+          "data": "LTma3rJ8GskmQsE96WKRO6P9+FZOB3/xECQNW0jCdmywaB7izZ4lcRX0mQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "UpZPtc7qTCr9/oXiTOCvDg==",
+          "iv": "oM7mqf+yg0PNHfzj",
+          "data": "BXZdjn2t08ylYnJSafwYN1uf3yJSdi9B1h/6vDJkkzu7u98AnK4J2cUnTQ=="
+        },
+        {
+          "iter": 250000,
+          "salt": "dLwjZhMUhHZofEXrkUBftA==",
+          "iv": "VM5R/88o4J3V1usA",
+          "data": "XOi4ik1sLDciZYeFKHy468Ue1ezhYIE2X7ydg5CukHHEtINFu95PPWwC3Q=="
+        },
+        {
+          "iter": 250000,
+          "salt": "LCk0FCsfbzYva04HkcOqWg==",
+          "iv": "uvgmfFGOvrWSQXmU",
+          "data": "C2BHiVarSt96FEnqjo3hUN0pix+i09dob6ZMincDegD7PjuDuh0yp9cRmQ=="
+        }
+      ]
+    }
+  ]
+}

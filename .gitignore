@@ -1,0 +1,4 @@
+# Private files: real rewards and answers. Never publish these (the repo is public).
+private/
+# Local tool settings
+.claude/
