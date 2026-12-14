@@ -60,10 +60,11 @@
     }
   }
 
-  // Secret for a puzzle variant: derived from its level, so the link is never
-  // stored in plain text. (A determined coder could still derive it; see README.)
-  function puzzleSecret(variant) {
-    return 'dh1|' + variant.game + '|' + JSON.stringify(variant.level);
+  // Secret for a puzzle in a clue's pool. Puzzles are generated on each phone, so the
+  // key can't depend on the layout: it keeps the link out of plain text, but a
+  // determined coder could still derive it (see README).
+  function puzzleSecret(entryId, variant) {
+    return 'dh2|' + entryId + '|' + variant.vid + '|' + variant.game;
   }
 
   // Secret for trivia: every round's answer, normalised, in order.
@@ -122,6 +123,20 @@
     return v;
   }
 
+  // Each phone generates its own layout the first time and keeps it, so players
+  // don't all see the same puzzle, but refreshing never changes it.
+  const LEVEL_KEY = 'dh-levels';
+  function loadLevel(entry, variant) {
+    let map = {};
+    try { map = JSON.parse(g.localStorage.getItem(LEVEL_KEY) || '{}') || {}; } catch (e) { map = {}; }
+    const saved = map[entry.id];
+    if (saved && saved.vid === variant.vid && saved.game === variant.game && saved.diff === variant.diff && saved.level) return saved.level;
+    const level = g.DH.games[variant.game].generate(variant.diff || 'easy');
+    map[entry.id] = { vid: variant.vid, game: variant.game, diff: variant.diff, level };
+    try { g.localStorage.setItem(LEVEL_KEY, JSON.stringify(map)); } catch (e) { /* private mode: no memory */ }
+    return level;
+  }
+
   // ---------- DOM ----------
   // h('div', {class: 'x', onclick: fn}, 'text', child, [more])
   function h(tag, attrs, ...kids) {
@@ -178,7 +193,7 @@
 
   g.DH = {
     ITERATIONS, normalize, encryptReward, decryptReward, puzzleSecret, triviaSecret,
-    randInt, shuffle, randomId, isHttpUrl, pickVariant, h, drawQR,
+    randInt, shuffle, randomId, isHttpUrl, pickVariant, loadLevel, h, drawQR,
     games: {}, // filled by games/*.js
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = g.DH;

@@ -15,7 +15,8 @@ build step or backend. The only dependency is the QR library, loaded from jsDeli
 ## Puzzle games
 
 Each puzzle clue has a **pool** of games. The first time a phone opens the clue it gets
-one at random, and it keeps that same puzzle on every refresh or re-scan. The choice is
+one game at random and **generates its own layout** at the difficulty you chose, so players
+don't share answers. The phone keeps that same puzzle on every refresh or re-scan. The choice is
 stored in the phone's browser, so clearing browser data or switching to a private tab
 or another browser can give a new puzzle.
 
@@ -26,10 +27,10 @@ or another browser can give a new puzzle.
 | Floodlights | Each tap switches a light and its neighbours; get them all on |
 | Penalty memory | Repeat the keeper's dives in order; each round adds one more |
 | Mow the pitch | Mow every square exactly once without crossing your stripes |
-| Wet pitch | The ball skids until it hits something; score within the move limit |
+| Wet pitch | The ball skids until it hits something; stop it exactly on the goal within the move limit |
 
-Every layout is generated in the admin page as easy, medium or hard, and is checked to be
-solvable. Players can retry as often as they like.
+Every layout is checked to be solvable when it is generated. In admin, **Try** plays a fresh
+example layout. Players can retry as often as they like.
 
 ## Final task rounds
 
@@ -100,8 +101,8 @@ Then open http://localhost:8000/admin.html.
 - **Final task:** the key comes from all the correct answers, normalised (lowercase,
   trimmed, spaces collapsed). Only someone who knows every answer can unlock the phone number.
   With few rounds and options someone could still guess offline, so more questions and options help.
-- **Puzzle clues:** a game has to check the solution on the phone, so the key comes from
-  the puzzle layout itself. That stops casual peeking, but someone who reads the code could
+- **Puzzle clues:** a game has to check the solution on the phone, and each phone makes its
+  own layout, so the key comes from the clue and puzzle ids. That stops casual peeking, but someone who reads the code could
   unlock the group link without solving anything. That's fine for a group invite, but don't
   put anything truly secret behind a puzzle.
 - Never commit the `private/` folder or your trivia answers.

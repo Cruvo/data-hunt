@@ -172,27 +172,18 @@
   // ---------- form: puzzle pool ----------
   Object.entries(DH.games).forEach(([key, g]) => $('newGame').append(h('option', { value: key }, g.name)));
 
-  async function makeVariant(gameKey, diff) {
-    await new Promise((r) => setTimeout(r, 20)); // let "Generating…" paint
-    return { vid: DH.randomId(6), game: gameKey, diff, level: DH.games[gameKey].generate(diff) };
-  }
+  // Layouts are not stored: every phone generates its own the first time it opens the clue.
+  const makeVariant = (gameKey, diff) => ({ vid: DH.randomId(6), game: gameKey, diff });
 
-  async function busy(btn, fn) {
-    const label = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = 'Generating…';
-    try { await fn(); } finally { btn.disabled = false; btn.textContent = label; }
-  }
-
-  $('addGame').onclick = (ev) => busy(ev.target, async () => {
-    pool.push(await makeVariant($('newGame').value, $('newDiff').value));
+  $('addGame').onclick = () => {
+    pool.push(makeVariant($('newGame').value, $('newDiff').value));
     renderPool();
-  });
+  };
 
-  $('addAll').onclick = (ev) => busy(ev.target, async () => {
-    for (const key of Object.keys(DH.games)) pool.push(await makeVariant(key, $('newDiff').value));
+  $('addAll').onclick = () => {
+    for (const key of Object.keys(DH.games)) pool.push(makeVariant(key, $('newDiff').value));
     renderPool();
-  });
+  };
 
   function renderPool() {
     const el = $('pool');
@@ -202,28 +193,33 @@
     }
     el.replaceChildren(...pool.map((v, i) => {
       const g = DH.games[v.game];
+      const diff = h('select', { style: 'width:auto', 'aria-label': 'Difficulty', onchange: (e) => { v.diff = e.target.value; } },
+        ['easy', 'medium', 'hard'].map((d) => h('option', { value: d, selected: d === v.diff }, d[0].toUpperCase() + d.slice(1))));
       return h('div', { class: 'sub-block row' },
-        h('span', { style: 'flex:1' }, h('strong', {}, `${i + 1}. ${g ? g.name : v.game}`), ` · ${v.diff || ''}`),
-        h('button', { class: 'btn small', type: 'button', onclick: () => tryIt(v) }, 'Try'),
-        h('button', { class: 'btn small ghost', type: 'button', onclick: (ev) => busy(ev.target, async () => {
-          const nv = await makeVariant(v.game, v.diff);
-          pool[i] = Object.assign(nv, { vid: v.vid });
-          renderPool();
-        }) }, 'New layout'),
+        h('strong', { style: 'flex:1' }, `${i + 1}. ${g ? g.name : v.game}`),
+        diff,
+        h('button', { class: 'btn small', type: 'button', onclick: (ev) => tryIt(v, ev.target) }, 'Try'),
         h('button', { class: 'btn small red', type: 'button', onclick: () => { pool.splice(i, 1); renderPool(); } }, 'Remove'));
     }));
   }
 
-  function tryIt(v) {
+  // Plays a freshly generated example: each try (and each phone) gets a different layout.
+  async function tryIt(v, btn) {
     const g = DH.games[v.game];
-    $('tryTitle').textContent = `${g.name} · ${v.diff || ''}`;
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Generating…';
+    await new Promise((r) => setTimeout(r, 20)); // let "Generating…" paint
+    let level;
+    try { level = g.generate(v.diff); } finally { btn.disabled = false; btn.textContent = label; }
+    $('tryTitle').textContent = `${g.name} · ${v.diff || ''} (example layout)`;
     $('tryHow').textContent = g.how;
     const root = h('div');
     $('tryBoard').replaceChildren(root);
     const st = $('tryStatus');
     const set = (t, k) => { if (root.isConnected) { st.className = 'status' + (k ? ' msg ' + k : ''); st.textContent = t || ''; } };
     set('');
-    g.mount(root, v.level, { status: set, solved: () => set('Solved! Players would now see the group link.', 'ok') });
+    g.mount(root, level, { status: set, solved: () => set('Solved! Players would now see the group link.', 'ok') });
     $('tryDialog').showModal();
   }
   $('tryClose').onclick = () => $('tryDialog').close();
@@ -233,7 +229,7 @@
     if (priv[entry.id] && priv[entry.id].link) return priv[entry.id].link;
     for (const v of entry.variants || []) {
       if (!v.lock) continue;
-      const r = await DH.decryptReward(DH.puzzleSecret(v), v.lock);
+      const r = await DH.decryptReward(DH.puzzleSecret(entry.id, v), v.lock);
       if (r && r.link) return r.link;
     }
     return null;
@@ -276,8 +272,8 @@
         if (!link) throw new Error('Enter the WhatsApp group link.');
         entry.variants = [];
         for (const v of pool) {
-          const lock = !typed && v.lock ? v.lock : await DH.encryptReward(DH.puzzleSecret(v), { link });
-          entry.variants.push({ vid: v.vid, game: v.game, diff: v.diff, level: v.level, lock });
+          const lock = !typed && v.lock ? v.lock : await DH.encryptReward(DH.puzzleSecret(id, v), { link });
+          entry.variants.push({ vid: v.vid, game: v.game, diff: v.diff, lock });
         }
         newPriv.link = link;
       } else {

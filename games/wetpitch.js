@@ -1,20 +1,20 @@
 // Wet pitch: the ball skids until it hits a defender or the edge of the pitch.
-// Get it into the goal within the move limit.
+// It has to come to a stop exactly on the goal, within the move limit.
 (function () {
   'use strict';
   const { h, randInt } = DH;
-  const SETTINGS = { easy: { size: 6, walls: 0.14, min: 3, spare: 3 }, medium: { size: 7, walls: 0.15, min: 5, spare: 2 }, hard: { size: 8, walls: 0.15, min: 7, spare: 1 } };
+  const SETTINGS = { easy: { size: 7, walls: 0.14, min: 5, spare: 2 }, medium: { size: 8, walls: 0.15, min: 7, spare: 2 }, hard: { size: 9, walls: 0.15, min: 9, spare: 1 } };
   const DIRS = { up: [-1, 0], down: [1, 0], left: [0, -1], right: [0, 1] };
 
-  // Slide from i in direction d. Stops at walls/edges, or in the goal if it passes over it.
+  // Slide from i in direction d until the next square is a defender or off the pitch.
+  // Skidding over the goal does not count: the ball must stop on it.
   function slide(level, walls, i, [dr, dc]) {
-    const { size, goal } = level;
+    const { size } = level;
     let r = Math.floor(i / size), c = i % size;
     for (;;) {
       const nr = r + dr, nc = c + dc;
       if (nr < 0 || nr >= size || nc < 0 || nc >= size || walls[nr * size + nc]) break;
       r = nr; c = nc;
-      if (r * size + c === goal) break;
     }
     return r * size + c;
   }
@@ -35,13 +35,13 @@
 
   DH.games.wetpitch = {
     name: 'Wet pitch',
-    how: 'Swipe on the pitch or use the arrows. The ball skids until it hits a defender or the edge, and stops if it reaches the goal. Score within the move limit.',
+    how: 'Swipe on the pitch or use the arrows. The ball skids until it hits a defender or the edge, so it can slide straight past the goal. Make it stop exactly on the goal within the move limit.',
     generate(diff) {
       const s = SETTINGS[diff] || SETTINGS.medium;
       const n = s.size * s.size;
       let best = null;
       const until = Date.now() + 3000;
-      while (Date.now() < until) {
+      while (!best || Date.now() < until) { // never give up without a solvable board
         const walls = Array.from({ length: n }, () => (Math.random() < s.walls ? 1 : 0));
         const ball = randInt(n), goal = randInt(n);
         if (walls[ball] || walls[goal] || ball === goal) continue;

@@ -8,152 +8,69 @@
       "title": "Clue 1",
       "variants": [
         {
-          "vid": "cp2pyr",
+          "vid": "2rhmcs",
           "game": "floodlights",
           "diff": "easy",
-          "level": {
-            "size": 4,
-            "lights": "1110111000010001"
-          },
           "lock": {
             "iter": 250000,
-            "salt": "iIfrKTRNwFwq0Jlx9x5vGg==",
-            "iv": "KTUeTURHrIKxVH2g",
-            "data": "5Lr1nvFtLMW5aDdriNttSu0zr403BYVIFbzCRORLiOKdzG8og00Do2LZDiCtx7dljsOv2j7F57fvEn5Vj7ILdAAcR/Arnn/NIdho"
+            "salt": "ZDoBA/m0Vrb6/X/u8ObJTQ==",
+            "iv": "MFDR3+YESSvfCVZC",
+            "data": "3NyAb2fnkjgRcyzHks4pCHbsmr2tW+USwsoarp8ZbpmtEC25ayl0Pvz86sKgnq7SwmpxdbS1Sxr0O7ahpWsYNLeXKa5pqhlVL6DT"
           }
         },
         {
-          "vid": "95gwmv",
+          "vid": "ar4qvq",
           "game": "memory",
           "diff": "easy",
-          "level": {
-            "rounds": 5,
-            "seq": [
-              0,
-              2,
-              0,
-              2,
-              1
-            ]
-          },
           "lock": {
             "iter": 250000,
-            "salt": "bwbBHkJ7axkiPtc/Lrlc+w==",
-            "iv": "ZeZAb1k0j27gd1Bg",
-            "data": "wyEGFafsX+uvMvi826wN7pEf9P7F3yAithZ3jYdQFdkNDYhEkC/C7nhCQ65KkvCwApQevBRJWh9aS0dtgEr3BKucA7aEU92VEDOG"
+            "salt": "i0lK4lqZAcL2U/zcPbzBvQ==",
+            "iv": "FcIi67ekDQoavuQO",
+            "data": "lrs0zTyLE1BPsCIXnpPoZCn6s+9dlELd2m3WE79XJFv8x0NNRwzncIZd7rez8hyYb/CjQ1RLwrfTetwekcjSvHbynKoL3D4bB5xB"
           }
         },
         {
-          "vid": "m7awr8",
+          "vid": "q2khs9",
           "game": "clearpath",
           "diff": "easy",
-          "level": {
-            "blocks": [
-              [
-                2,
-                0,
-                2,
-                1
-              ],
-              [
-                3,
-                0,
-                3,
-                1
-              ],
-              [
-                2,
-                5,
-                3,
-                0
-              ],
-              [
-                4,
-                1,
-                3,
-                1
-              ],
-              [
-                0,
-                3,
-                3,
-                1
-              ],
-              [
-                3,
-                4,
-                2,
-                0
-              ],
-              [
-                2,
-                3,
-                2,
-                0
-              ]
-            ],
-            "moves": 4
-          },
           "lock": {
             "iter": 250000,
-            "salt": "96Y6C7XWPSKhxVH1h+7u8A==",
-            "iv": "R7J7TA/mRaz7FUEl",
-            "data": "09EeJV8pqPaf2YjWQwLCyr/ozAVgcWFP9rApDC/2Q7f4PDAztJNtisBNlAomEMMLamlDl5vmYs0qntxRZEYPcWlH92CoiJyNDBCF"
+            "salt": "zVKhN5ZOJII3kzddhPZ2Lg==",
+            "iv": "z5rPG9GLXMN+DU4x",
+            "data": "b32w/MIHKpTj7IMpXESPReBr0JdL+/0C5iRyEs1tkir+83gI0twbpDny1ozQhp5wQEjpGqK+nZ5Feg/98DRL+zUHkFAiJolxzG56"
           }
         },
         {
-          "vid": "ahqucb",
+          "vid": "wcjpju",
           "game": "passball",
           "diff": "easy",
-          "level": {
-            "w": 4,
-            "rows": 4,
-            "inRow": 2,
-            "outRow": 0,
-            "types": "IIILLLILILILLIII",
-            "rots": "1332320000101033"
-          },
           "lock": {
             "iter": 250000,
-            "salt": "T/8eYh5z4upbrPWunOALqQ==",
-            "iv": "cqNDEkhYXw5Zu4Rr",
-            "data": "CqqJkQjWDkwMLYZC9WMHAph0sSvDhtBWP3ZQmnc2B8i28Q0wD7M0Hnl6WhJks0NeN3jkZBlKwpCHjA88qXz03NhmNP03C0uDhY/R"
+            "salt": "zo/QwGEsLMJcVnRZTAZ5hw==",
+            "iv": "QCIwHnMRNfFW6GXD",
+            "data": "erb2m81gtptofpN77To2lN5CkBOhG8cQcCBtZjvV6oCPj3DZ5RFXLVehdRO6KBjqXXLfiAvpHiDyMfUJ5GbOKWVn5LTlejoVY4ru"
           }
         },
         {
-          "vid": "f9zbnx",
+          "vid": "8d9yg3",
           "game": "mow",
           "diff": "easy",
-          "level": {
-            "w": 5,
-            "rows": 5,
-            "start": 11,
-            "cones": "1100011000000010000000000"
-          },
           "lock": {
             "iter": 250000,
-            "salt": "GkFSCyShpPoat36ACFSuRg==",
-            "iv": "gI8PydlfNPhaQlqi",
-            "data": "VJ/DJmjnL9dcbZmjql8FpDMOVAqATvUZxfGwEw5CwV43Ntf6LPGx4xGVdfy51OIwTMwXVNic6bTdpq927uoYBB0395NhU86XAGQa"
+            "salt": "Hd7WlfujEtSnbnuvd2lqUQ==",
+            "iv": "5qBAa1fHF0/mPhIJ",
+            "data": "3c0O3KRMIXUQ0mYDaZRxPpWUvryr7dLMKTqwFFPB0V3L4uR20iWlva19J9gRlCxdXd5vdJxGZYBPgUfz6GjzWIuGB6QiQUM6K3a9"
           }
         },
         {
-          "vid": "ir8i75",
+          "vid": "xf6dhn",
           "game": "wetpitch",
           "diff": "easy",
-          "level": {
-            "size": 6,
-            "ball": 20,
-            "goal": 7,
-            "walls": "000000100110001000000100000000000000",
-            "moves": 4,
-            "limit": 7
-          },
           "lock": {
             "iter": 250000,
-            "salt": "D9JudueZlHR+FC2NLx1PxA==",
-            "iv": "pC007wPQkEL6vE4y",
-            "data": "qZ/jkqctLveuqr4FHjDxXbKNLTr7R5YiuGnmhp5joybo6MLONCpzkeeO/GPtGLVnLuPBd9RXztkEzJ6nW7cYtb4TxepuYwEwL5vE"
+            "salt": "KHP5TepFNGlYDa5Zlvu/TA==",
+            "iv": "xrtL37shaJ45tqP9",
+            "data": "+ANev6kip/kn8rp+c078icmfzK+TdcbX2GeGXD1gJHCkbHLicqxfygvKbmnb28mlzpPCrFY3FiWD+jASTU1YpuSVcAFJprcMQiGW"
           }
         }
       ]

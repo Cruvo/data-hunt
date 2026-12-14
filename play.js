@@ -46,12 +46,13 @@
     const status = h('div', { class: 'status' });
     const slot = h('div');
     const again = h('button', { class: 'btn ghost block', type: 'button', onclick: mount }, 'Start again');
+    let level = null; // this phone's own layout, generated once and kept
 
     function mount() {
       const root = h('div'); // fresh element each time, so old timers notice they are detached
       slot.replaceChildren(root);
       setMsg(status, '', '');
-      game.mount(root, variant.level, {
+      game.mount(root, level, {
         // ignore calls from a game instance that was replaced by "Start again"
         status: (text, kind) => { if (root.isConnected) setMsg(status, kind, text); },
         solved: () => { if (root.isConnected) win(); },
@@ -60,7 +61,7 @@
 
     async function win() {
       setMsg(status, 'ok', 'Solved! Unlocking your reward…');
-      const reward = await DH.decryptReward(DH.puzzleSecret(variant), variant.lock);
+      const reward = await DH.decryptReward(DH.puzzleSecret(entry.id, variant), variant.lock);
       if (!reward || !DH.isHttpUrl(reward.link)) return setMsg(status, 'err', 'Solved, but this clue\'s reward is broken. Tell the organiser.');
       renderGroupReward(reward.link);
     }
@@ -70,7 +71,11 @@
       h('h2', {}, game.name),
       h('p', { class: 'how' }, game.how),
       slot, status, again));
-    mount();
+    slot.append(h('p', { class: 'center muted' }, 'Setting up your puzzle…'));
+    setTimeout(() => { // let the message paint; harder layouts can take a moment to generate
+      try { level = DH.loadLevel(entry, variant); } catch (e) { return setMsg(status, 'err', 'Could not set up this puzzle: ' + e.message); }
+      mount();
+    }, 30);
   }
 
   function renderGroupReward(link) {
