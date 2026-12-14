@@ -36,10 +36,10 @@
       async function play() {
         accepting = false;
         api.status(`Round ${round} of ${level.rounds}: watch the keeper…`);
-        await wait(600);
+        await wait(450);
         for (let k = 0; k < round && alive; k++) {
-          await flash(seq[k], 'flash', 550);
-          await wait(200);
+          await flash(seq[k], 'flash', 350);
+          await wait(120);
         }
         if (!alive || !root.isConnected) return;
         pos = 0;
@@ -68,7 +68,7 @@
         }
         round++;
         api.status('Goal! Next round…', 'ok');
-        await wait(800);
+        await wait(600);
         play();
       }
     },

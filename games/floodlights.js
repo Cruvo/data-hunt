@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const { h, randInt } = DH;
-  const SETTINGS = { easy: { size: 4, presses: 3 }, medium: { size: 5, presses: 5 }, hard: { size: 5, presses: 8 } };
+  const SETTINGS = { easy: { size: 5, presses: 5 }, medium: { size: 5, presses: 7 }, hard: { size: 6, presses: 9 } };
 
   function toggle(state, size, i) {
     const r = Math.floor(i / size), c = i % size;
