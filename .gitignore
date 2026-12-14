@@ -2,3 +2,5 @@
 private/
 # Local tool settings
 .claude/
+# Print-ready QR codes (made locally)
+print/
